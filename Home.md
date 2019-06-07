@@ -22,7 +22,7 @@ A partir destas definições o algoritmo rodou para o dataset vizinhos.txt obten
 ![](https://github.com/alef123vinicius/RedeKohonenIris/blob/master/mapa2.png)
 
 # Objetivo 2: 
-Era implementar as duas redes PCAs sendo que cada uma delas seria entrada de uma mlp. Ao final dos resultados pode-se perceber que as duas redes produzem valores de acurácia parecidos para o dataset íris, obtendo uma acurácia acima de 90% para ambos.
+Implementar as duas redes PCAs sendo que cada uma delas seria entrada de uma mlp. Ao final dos resultados pode-se perceber que as duas redes produzem valores de acurácia parecidos para o dataset íris, obtendo uma acurácia acima de 90% para ambos.
 
 ## Resultados do teste:
 
